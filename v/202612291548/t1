@@ -1,0 +1,1 @@
+ let r=null,mal=null;for(const c of casas(k))for(const v of["search-v2","search"]){if(r)break;const url=`https://${c=="r"?"jsearch.p.rapidapi.com":"api.openwebninja.com/jsearch"}/${v}?${fim}${cur?"&cursor="+e(cur):""}`,cab=c=="r"?{"X-RapidAPI-Key":k,"X-RapidAPI-Host":"jsearch.p.rapidapi.com"}:{"x-api-key":k};
